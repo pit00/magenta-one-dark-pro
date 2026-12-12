@@ -1,10 +1,10 @@
 {
-    "name": "one-dark-pro-magenta",
-    "displayName": "One Dark Pro Magenta",
-    "description": "One Dark Pro Magenta",
-    "version": "1.0.1",
+    "name": "one-dark-pro-magenta-theme",
+    "displayName": "One Dark Pro Magenta Theme",
+    "description": "One Dark Pro Magenta Theme",
+    "version": "1.0.4",
     "icon": "images/icon.png",
-    "publisher": "pit00",
+    "publisher": "pit000",
     "repository": {
         "type": "git",
         "url": "https://github.com/pit00/magenta-one-dark-pro"
